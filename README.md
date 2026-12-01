@@ -2,7 +2,7 @@
 - 👋 Hi, I’m @FireDasher
 - 👀 I’m interested in Gaming and Programming and I use the Rust programming language
 - 🎮 My favorite games are Terraria, Geometry Dash, and Minecraft
-- 🌱 I use Arch btw
+- 🌱 I use Windows again (left Arch)
 - 📫 How to reach me: https://www.youtube.com/@FireDasher22
 - 😄 Pronouns: He / Him / His
 - ⚡ Fun fact: the default speed in geometry dash is exactly 10.386 blocks per second
