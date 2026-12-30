@@ -1,4 +1,4 @@
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=1000&pause=500&center=true&width=435&lines=Hello+I+am+%22FireDasher%22;How+vexingly+quick+daft+zebras+jump;Quick+fox+jumps+nightly+above+wizard;Sphinx+of+black+quartz%2C+judge+my+vow;Waltz%2C+bad+nymph%2C+for+quick+jigs+vex;Glib+jocks+quiz+nymph+to+vex+dwarf" alt="Typing SVG" />
+<p align=center><img src="https://readme-typing-svg.demolab.com?font=Orbitron&duration=1000&pause=500&color=F7F7F7&center=true&vCenter=true&width=435&lines=Hello+I+am+%22FireDasher%22;How+vexingly+quick+daft+zebras+jump;Quick+fox+jumps+nightly+above+wizard;Sphinx+of+black+quartz%2C+judge+my+vow;Waltz%2C+bad+nymph%2C+for+quick+jigs+vex;Glib+jocks+quiz+nymph+to+vex+dwarf" alt="Typing SVG" /></p>
 - 👋 Hi, I’m @FireDasher
 - 👀 I’m interested in Gaming and Programming and I use the Rust programming language
 - 🎮 My favorite games are Terraria, Geometry Dash, and Minecraft
